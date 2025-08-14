@@ -1,0 +1,20 @@
+{
+  "filler": "#",
+  "rubble": "}",
+  "allowfillers": false,
+  "minfloors": 1,
+  "maxfloors": 1,
+  "maxcellars": 0,
+  "allowDoors": false,
+  "preferslonely": 0.9,
+  "parts": [
+    {
+      "floor": 0,
+      "part": "thcities:garage0"
+    },
+    {
+      "floor": 1,
+      "part": "thcities:garage1"
+    }
+  ]
+}

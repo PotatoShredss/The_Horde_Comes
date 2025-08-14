@@ -1,0 +1,78 @@
+#How much additional storage the Hiking Pack gives(INTEGERS ONLY)
+#Range: > 0
+hikingPackStorage = 21
+#How many additional hotbar slots the Hiking Pack gives(INTEGERS ONLY)
+#Range: > 0
+hikingPackSlots = 2
+#How much additional storage the Book Bag gives(INTEGERS ONLY)
+#Range: > 0
+bookBagStorage = 12
+#How many additional hotbar slots the Book Bag gives(INTEGERS ONLY)
+#Range: > 0
+bookBagSlots = 1
+#How much additional storage the Day Bag gives(INTEGERS ONLY)
+#Range: > 0
+dayBagStorage = 14
+#How many additional hotbar slots the Day Bag gives(INTEGERS ONLY)
+#Range: > 0
+dayBagSlots = 1
+#How much additional storage the Spec-Ops Bag gives(INTEGERS ONLY)
+#Range: > 0
+specOpsBagStorage = 27
+#How many additional hotbar slots the Spec-Ops Bag gives(INTEGERS ONLY)
+#Range: > 0
+specOpsBagSlots = 2
+#How much additional storage the Tool Box gives(INTEGERS ONLY)
+#Range: > 0
+toolBoxStorage = 27
+#How many additional hotbar slots the Tool Box gives(INTEGERS ONLY)
+#Range: > 0
+toolBoxSlots = 2
+#How much additional storage the cat bag gives(INTEGERS ONLY)
+#Range: > 0
+catBagStorage = 27
+#How many additional hotbar slots the cat bag gives(INTEGERS ONLY)
+#Range: > 0
+catBagSlots = 2
+#How much additional storage the Drawstring Bag gives(INTEGERS ONLY)
+#Range: > 0
+drawstringBagStorage = 9
+#How much additional storage the Cloth Bag gives(INTEGERS ONLY)
+#Range: > 0
+clothBagStorage = 9
+#How much additional storage the Handmade Knapsack gives(INTEGERS ONLY)
+#Range: > 0
+handMadeKnapsackStorage = 5
+#How much additional storage the Knapsack gives(INTEGERS ONLY)
+#Range: > 0
+knapsackStorage = 15
+#How much additional storage the Leather Bag gives(INTEGERS ONLY)
+#Range: > 0
+leatherBagStorage = 15
+#How much additional storage the military bag gives(INTEGERS ONLY)
+#Range: > 0
+militaryBagStorage = 27
+#How many additional hotbar slots the large belt gives(INTEGERS ONLY)
+#Range: > 0
+largePouchSlots = 2
+#How many additional hotbar slots the small pouch gives(INTEGERS ONLY)
+#Range: > 0
+smallPouchSlots = 1
+#How many additional hotbar slots the toolbelt gives(INTEGERS ONLY)
+#Range: > 0
+toolBeltSlots = 4
+#How many belt slots the toolbelt adds/removes.(INTEGERS ONLY)
+# Note that this value should essentially always be negative or 0, as otherwise you will be able to equip infinite belts.
+#Range: > -2
+toolBeltRestriction = -1
+#How many additional hotbar slots the specops belt gives(INTEGERS ONLY)
+#Range: > 0
+specOpsUtilityBeltSlots = 5
+#How many belt slots the specops belt adds/removes.(INTEGERS ONLY)
+# Note that this value should essentially always be negative or 0, as otherwise you will be able to equip infinite belts.
+#Range: > -2
+specOpsUtilityBeltRestriction = -1
+#How many additional hotbar slots the cat pouch belt adds/removes.(INTEGERS ONLY)
+#Range: > 0
+catPouchSlots = 2
+

@@ -1,0 +1,13 @@
+{
+  "type": "condition",
+  "values": [
+    {
+      "factor": 1,
+      "value": "thcities:chests/testtable"
+    },
+    {
+      "factor": 1,
+      "value": "thcities:chests/gun_loot_poor"
+    }
+  ]
+}

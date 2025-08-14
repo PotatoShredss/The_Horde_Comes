@@ -1,0 +1,9 @@
+{
+  "type": "condition",
+  "values": [
+    {
+      "factor": 1,
+      "value": "thcities:chests/garage_loot_poor"
+    }
+  ]
+}
