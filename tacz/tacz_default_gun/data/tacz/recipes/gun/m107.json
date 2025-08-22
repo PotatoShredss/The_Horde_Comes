@@ -33,7 +33,7 @@
   ],
   "result": {
     "type": "gun",
-    "id": "tacz:m107",
+    "id": "minecraft:air",
     "attachments": {
       "scope": "tacz:scope_contender"
     }

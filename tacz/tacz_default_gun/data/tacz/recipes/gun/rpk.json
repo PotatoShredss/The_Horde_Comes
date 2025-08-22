@@ -27,7 +27,7 @@
   ],
   "result": {
     "type": "gun",
-    "id": "tacz:rpk",
+    "id": "minecraft:air",
     "attachments": {
       "stock": "tacz:oem_stock_heavy"
     }

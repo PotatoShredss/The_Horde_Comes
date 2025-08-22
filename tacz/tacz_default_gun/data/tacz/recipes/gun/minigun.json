@@ -33,7 +33,7 @@
   ],
   "result": {
     "type": "gun",
-    "id": "tacz:minigun"
+    "id": "minecraft:air"
   },
   "type": "tacz:gun_smith_table_crafting"
 }

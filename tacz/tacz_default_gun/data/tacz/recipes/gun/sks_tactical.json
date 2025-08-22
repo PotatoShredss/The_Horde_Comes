@@ -21,7 +21,7 @@
   ],
   "result": {
     "type": "gun",
-    "id": "tacz:sks_tactical",
+    "id": "minecraft:air",
     "attachments": {
       "stock": "tacz:stock_m4ss"
     }

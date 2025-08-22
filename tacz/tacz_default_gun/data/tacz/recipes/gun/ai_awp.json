@@ -27,7 +27,7 @@
   ],
   "result": {
     "type": "gun",
-    "id": "tacz:ai_awp",
+    "id": "minecraft:air",
     "attachments": {
       "scope": "tacz:scope_contender"
     }

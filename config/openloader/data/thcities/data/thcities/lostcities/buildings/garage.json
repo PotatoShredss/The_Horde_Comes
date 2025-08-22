@@ -6,7 +6,7 @@
   "maxfloors": 1,
   "maxcellars": 0,
   "allowDoors": false,
-  "preferslonely": 0.9,
+  "preferslonely": 0.4,
   "parts": [
     {
       "floor": 0,
